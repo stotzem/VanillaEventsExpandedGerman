@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: crashed shuttle -->
+    <VEE_Shuttle.label>abgestürzte Raumfähre</VEE_Shuttle.label>
+    <!-- EN: A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage. -->
+    <VEE_Shuttle.description>Eine abgestürzte Raumfähre aus Spacer-Technologie für den Transport zwischen Oberfläche und Orbit. Kann demontiert werden, um wertvolles Bergungsgut zu gewinnen.</VEE_Shuttle.description>
+    <!-- EN: crashed shuttle (incoming) -->
+    <ShuttleChunkIncoming.label>abgestürzte Raumfähre (ankommend)</ShuttleChunkIncoming.label>
+    <!-- EN: crashed shuttle -->
+    <VEE_Shuttle_Combat.label>abgestürzte Raumfähre</VEE_Shuttle_Combat.label>
+    <!-- EN: A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage. -->
+    <VEE_Shuttle_Combat.description>Eine abgestürzte Raumfähre aus Spacer-Technologie für den Transport zwischen Oberfläche und Orbit. Kann demontiert werden, um wertvolles Bergungsgut zu gewinnen.</VEE_Shuttle_Combat.description>
+    <!-- EN: crashed shuttle (incoming) -->
+    <VEE_ShuttleChunkIncoming_Combat.label>abgestürzte Raumfähre (ankommend)</VEE_ShuttleChunkIncoming_Combat.label>
+    <!-- EN: crashed shuttle -->
+    <VEE_Shuttle_Heavy.label>abgestürzte Raumfähre</VEE_Shuttle_Heavy.label>
+    <!-- EN: A crashed, spacer-tech shuttle designed for transit between surface and orbit. Can be deconstructed to yield some valuable salvage. -->
+    <VEE_Shuttle_Heavy.description>Eine abgestürzte Raumfähre aus Spacer-Technologie für den Transport zwischen Oberfläche und Orbit. Kann demontiert werden, um wertvolles Bergungsgut zu gewinnen.</VEE_Shuttle_Heavy.description>
+    <!-- EN: crashed shuttle (incoming) -->
+    <VEE_ShuttleChunkIncoming_Heavy.label>abgestürzte Raumfähre (ankommend)</VEE_ShuttleChunkIncoming_Heavy.label>
+    <!-- EN: orbital ship chunk (incoming) -->
+    <VEE_ShipChunkHumanIncoming.label>Orbitalschiffteil (ankommend)</VEE_ShipChunkHumanIncoming.label>
+    <!-- EN: orbital ship chunk (incoming) -->
+    <VEE_ShipChunkHumanIncoming_Volatile.label>Orbitalschiffteil (ankommend)</VEE_ShipChunkHumanIncoming_Volatile.label>
+    <!-- EN: orbital ship chunk (incoming) -->
+    <VEE_ShipChunkHumanIncoming_Cargo.label>Orbitalschiffteil (ankommend)</VEE_ShipChunkHumanIncoming_Cargo.label>
+    <!-- EN: orbital ship chunk (incoming) -->
+    <VEE_ShipChunkHumanIncoming_DropPod.label>Orbitalschiffteil (ankommend)</VEE_ShipChunkHumanIncoming_DropPod.label>
+    <!-- EN: orbital ship chunk -->
+    <VEE_ShipChunkHuman.label>Orbitalschiffteil</VEE_ShipChunkHuman.label>
+    <!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+    <VEE_ShipChunkHuman.description>Ein großes Teil eines Orbitalschiffs, das bei einem katastrophalen Strukturversagen im hohen Orbit gewaltsam abgerissen wurde. Es ist erst vor Kurzem abgestürzt und enthält noch nützliche Ressourcen, die du durch Demontieren gewinnen kannst.</VEE_ShipChunkHuman.description>
+    <!-- EN: Deconstruct for valuable resources. -->
+    <VEE_ShipChunkHuman.comps.0.inspectString>Demontieren, um wertvolle Ressourcen zu gewinnen.</VEE_ShipChunkHuman.comps.0.inspectString>
+    <!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+    <VEE_ShipChunkHuman_Volatile_Spawner.description>Ein großes Teil eines Orbitalschiffs, das bei einem katastrophalen Strukturversagen im hohen Orbit gewaltsam abgerissen wurde. Es ist erst vor Kurzem abgestürzt und enthält noch nützliche Ressourcen, die du durch Demontieren gewinnen kannst.</VEE_ShipChunkHuman_Volatile_Spawner.description>
+    <!-- EN: Deconstruct for valuable resources. -->
+    <VEE_ShipChunkHuman_Volatile_Spawner.comps.0.inspectString>Demontieren, um wertvolle Ressourcen zu gewinnen.</VEE_ShipChunkHuman_Volatile_Spawner.comps.0.inspectString>
+    <!-- EN: orbital ship chunk -->
+    <VEE_ShipChunkHuman_Volatile_Spawner.label>Orbitalschiffteil</VEE_ShipChunkHuman_Volatile_Spawner.label>
+    <!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+    <VEE_ShipChunkHuman_Cargo.description>Ein großes Teil eines Orbitalschiffs, das bei einem katastrophalen Strukturversagen im hohen Orbit gewaltsam abgerissen wurde. Es ist erst vor Kurzem abgestürzt und enthält noch nützliche Ressourcen, die du durch Demontieren gewinnen kannst.</VEE_ShipChunkHuman_Cargo.description>
+    <!-- EN: Deconstruct for valuable resources. -->
+    <VEE_ShipChunkHuman_Cargo.comps.0.inspectString>Demontieren, um wertvolle Ressourcen zu gewinnen.</VEE_ShipChunkHuman_Cargo.comps.0.inspectString>
+    <!-- EN: orbital ship chunk -->
+    <VEE_ShipChunkHuman_Cargo.label>Orbitalschiffteil</VEE_ShipChunkHuman_Cargo.label>
+    <!-- EN: A large chunk of an orbital ship, violently torn off during a catastrophic structural failure in high orbit. Having crashlanded not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+    <VEE_ShipChunkHuman_DropPod_Spawner.description>Ein großes Teil eines Orbitalschiffs, das bei einem katastrophalen Strukturversagen im hohen Orbit gewaltsam abgerissen wurde. Es ist erst vor Kurzem abgestürzt und enthält noch nützliche Ressourcen, die du durch Demontieren gewinnen kannst.</VEE_ShipChunkHuman_DropPod_Spawner.description>
+    <!-- EN: Deconstruct for valuable resources. -->
+    <VEE_ShipChunkHuman_DropPod_Spawner.comps.0.inspectString>Demontieren, um wertvolle Ressourcen zu gewinnen.</VEE_ShipChunkHuman_DropPod_Spawner.comps.0.inspectString>
+    <!-- EN: orbital ship chunk -->
+    <VEE_ShipChunkHuman_DropPod_Spawner.label>Orbitalschiffteil</VEE_ShipChunkHuman_DropPod_Spawner.label>
+    <!-- EN: slag (incoming) -->
+    <SlagIncoming.label>Schlacke (ankommend)</SlagIncoming.label>
+</LanguageData>

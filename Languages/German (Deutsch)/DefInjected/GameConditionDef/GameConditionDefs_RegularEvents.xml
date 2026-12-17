@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Drought -->
+    <VEE_Drought.label>Dürre</VEE_Drought.label>
+    <!-- EN: An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected. -->
+    <VEE_Drought.description>Eine extreme Dürre hat die Gegend erfasst. Die Regenwolken sind verschwunden und die Sonne dörrt die Erde aus.\n\nFeldfrüchte und Wildpflanzen im Freien leiden stark unter der Trockenheit: Sie wachsen kaum noch und sterben schließlich ab. Feuer breiten sich viel schneller aus.\n\nPflanzen in Hydrokulturbecken sind nicht betroffen.</VEE_Drought.description>
+    <!-- EN: The drought is ending. -->
+    <VEE_Drought.endMessage>Die Dürre endet.</VEE_Drought.endMessage>
+    <!-- EN: An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected. -->
+    <VEE_Drought.letterText>Eine extreme Dürre hat die Gegend erfasst. Die Regenwolken sind verschwunden und die Sonne dörrt die Erde aus.\n\nFeldfrüchte und Wildpflanzen im Freien leiden stark unter der Trockenheit: Sie wachsen kaum noch und sterben schließlich ab. Feuer breiten sich viel schneller aus.\n\nPflanzen in Hydrokulturbecken sind nicht betroffen.</VEE_Drought.letterText>
+    <!-- EN: orbital ship crash -->
+    <SpaceBattle.label>Orbitalschiffabsturz</SpaceBattle.label>
+    <!-- EN: A massive orbital ship has suffered a catastrophic structural failure in orbit directly above your region! -->
+    <SpaceBattle.description>Ein riesiges Orbitalschiff hat direkt über deiner Region einen katastrophalen Strukturschaden erlitten!</SpaceBattle.description>
+    <!-- EN: The orbital ship crash is ending. -->
+    <SpaceBattle.endMessage>Der Orbitalschiffabsturz ist vorbei.</SpaceBattle.endMessage>
+    <!-- EN: psychic stimulation -->
+    <VEE_PsychicStimulation.label>übersinnliche Stimulation</VEE_PsychicStimulation.label>
+    <!-- EN: Some distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. -->
+    <VEE_PsychicStimulation.description>Eine ferne Maschine der Freude hat übersinnliche Schwingungen ausgesandt, die über die Region hinweggefegt sind und gezielt mit den Köpfen einer bestimmten Bevölkerungsgruppe in Resonanz treten.</VEE_PsychicStimulation.description>
+    <!-- EN: The psychic stimulation is ending. -->
+    <VEE_PsychicStimulation.endMessage>Die übersinnliche Stimulation endet.</VEE_PsychicStimulation.endMessage>
+    <!-- EN: Every {0} colonist seems more joyful!\n\nSome distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. Your colonists feel a deep, soothing calm as their minds are stimulated by the ethereal energy. They are finding great relaxation in this mental state. For a few days, their recreation will be completely satisfied. -->
+    <VEE_PsychicStimulation.letterText>Alle Kolonisten, die {0} sind, wirken fröhlicher!\n\nEine ferne Maschine der Freude hat übersinnliche Schwingungen ausgesandt, die über die Region hinweggefegt sind und gezielt mit den Köpfen einer bestimmten Bevölkerungsgruppe in Resonanz treten. Deine Kolonisten verspüren eine tiefe, wohltuende Ruhe, während die ätherische Energie ihren Geist stimuliert. In diesem Geisteszustand finden sie große Entspannung. Einige Tage lang ist ihr Bedürfnis nach Entspannung vollständig gedeckt.</VEE_PsychicStimulation.letterText>
+    <!-- EN: psychic overdrive -->
+    <VEE_PsychicOverdrive.label>übersinnliche Übersteuerung</VEE_PsychicOverdrive.label>
+    <!-- EN: A wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists! -->
+    <VEE_PsychicOverdrive.description>Eine Welle übersinnlicher Energie ist über die Kolonie hinweggefegt und tritt gezielt mit den Köpfen einiger deiner Kolonisten in Resonanz!</VEE_PsychicOverdrive.description>
+    <!-- EN: The psychic overdrive is ending. -->
+    <VEE_PsychicOverdrive.endMessage>Die übersinnliche Übersteuerung endet.</VEE_PsychicOverdrive.endMessage>
+    <!-- EN: Every {0} colonist focuses much more on their work!\n\nA wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists!\n\nTheir thoughts are racing, and their bodies are moving with newfound efficiency. For the next few days, their work speed will be significantly boosted by this psychic overcharge. -->
+    <VEE_PsychicOverdrive.letterText>Alle Kolonisten, die {0} sind, konzentrieren sich viel stärker auf ihre Arbeit!\n\nEine Welle übersinnlicher Energie ist über die Kolonie hinweggefegt und tritt gezielt mit den Köpfen einiger deiner Kolonisten in Resonanz!\n\nIhre Gedanken rasen und ihre Körper bewegen sich mit neuer Effizienz. In den nächsten Tagen ist ihre Arbeitsgeschwindigkeit durch diese übersinnliche Überladung deutlich erhöht.</VEE_PsychicOverdrive.letterText>
+    <!-- EN: psychic hum -->
+    <VEE_PsychicHum.label>übersinnliches Summen</VEE_PsychicHum.label>
+    <!-- EN: A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random. -->
+    <VEE_PsychicHum.description>Ein seltsames, misstönendes übersinnliches Summen vibriert durch die Köpfe einiger Leute, die scheinbar zufällig ausgewählt wurden.</VEE_PsychicHum.description>
+    <!-- EN: The psychic hum is ending. -->
+    <VEE_PsychicHum.endMessage>Das übersinnliche Summen endet.</VEE_PsychicHum.endMessage>
+    <!-- EN: A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random.\n\nThey are unable to rest or find any relief, and their mental state is rapidly deteriorating as their exhaustion and need for recreation skyrocket.\n\nColonists affected:\n\n{0}. -->
+    <VEE_PsychicHum.letterText>Ein seltsames, misstönendes übersinnliches Summen vibriert durch die Köpfe einiger Leute, die scheinbar zufällig ausgewählt wurden.\n\nSie können sich weder erholen noch Linderung finden, und ihr Geisteszustand verschlechtert sich rapide, während ihre Erschöpfung und ihr Bedürfnis nach Entspannung in die Höhe schnellen.\n\nBetroffene Kolonisten:\n\n{0}.</VEE_PsychicHum.letterText>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: psychic lotus seedling -->
+    <VEE_Plant_PsychicLotusSeedling.label>Psycho-Lotus-Setzling</VEE_Plant_PsychicLotusSeedling.label>
+    <!-- EN: An unnatural, faintly glowing sprout that seems to root itself in reality rather than soil. While harmless, it is the beginning of a highly dangerous bloom and should be uprooted before it matures. -->
+    <VEE_Plant_PsychicLotusSeedling.description>Ein unnatürlicher, schwach leuchtender Spross, der eher in der Wirklichkeit als im Boden zu wurzeln scheint. Er ist zwar harmlos, aber der Anfang einer höchst gefährlichen Blüte und sollte ausgerissen werden, bevor er heranreift.</VEE_Plant_PsychicLotusSeedling.description>
+    <!-- EN: psychic lotus -->
+    <VEE_Plant_PsychicLotus.label>Psycho-Lotus</VEE_Plant_PsychicLotus.label>
+    <!-- EN: A mesmerizing, ethereal bloom that acts as a dimensional anchor, emitting floating, firefly-like flecks of light. It actively terraforms the area by continuously spawning alien flora around it. Destroying it may trigger a final, rapid burst of otherworldly growth. -->
+    <VEE_Plant_PsychicLotus.description>Eine faszinierende, ätherische Blüte, die als dimensionaler Anker dient und schwebende, glühwürmchenartige Lichtpunkte aussendet. Sie formt die Umgebung aktiv um, indem sie ständig fremdartige Pflanzen um sich herum hervorbringt. Wird sie zerstört, kann das einen letzten, rasanten Schub jenseitigen Wachstums auslösen.</VEE_Plant_PsychicLotus.description>
+    <!-- EN: pink grass -->
+    <VEE_Plant_PinkGrass.label>rosa Gras</VEE_Plant_PinkGrass.label>
+    <!-- EN: A vibrant, otherworldly groundcover that feels unsettlingly smooth to the touch. It appears to feed on ambient psychic energy rather than soil or sunlight. -->
+    <VEE_Plant_PinkGrass.description>Ein leuchtender, jenseitiger Bodendecker, der sich beunruhigend glatt anfühlt. Er scheint sich von übersinnlicher Energie zu ernähren statt von Erde oder Sonnenlicht.</VEE_Plant_PinkGrass.description>
+    <!-- EN: tall pink grass -->
+    <VEE_Plant_TallPinkGrass.label>hohes rosa Gras</VEE_Plant_TallPinkGrass.label>
+    <!-- EN: Overgrown stalks of alien grass. Its long, vibrant blades sway rhythmically, completely ignoring the direction of the local wind. -->
+    <VEE_Plant_TallPinkGrass.description>Wuchernde Halme fremdartigen Grases. Seine langen, leuchtenden Blätter wiegen sich rhythmisch hin und her, ganz gleich, woher der Wind weht.</VEE_Plant_TallPinkGrass.description>
+    <!-- EN: vysp strands -->
+    <VEE_Plant_VyspStrands.label>Vysp-Fäden</VEE_Plant_VyspStrands.label>
+    <!-- EN: Bizarre, thread-like growths that hum faintly when approached. The strands vibrate constantly, potentially echoing the psychic pressure of their home dimension. -->
+    <VEE_Plant_VyspStrands.description>Bizarre, fadenartige Gewächse, die leise summen, wenn man sich ihnen nähert. Die Fäden vibrieren ständig, vielleicht als Widerhall des übersinnlichen Drucks ihrer Heimatdimension.</VEE_Plant_VyspStrands.description>
+    <!-- EN: cyllen cluster -->
+    <VEE_Plant_CyllenCluster.label>Cyllen-Büschel</VEE_Plant_CyllenCluster.label>
+    <!-- EN: A dense grouping of bulbous alien foliage that pulses with a slow, heartbeat-like rhythm. Standing near it leaves observers with the uneasy, creeping sensation of being watched by a thousand eyes. -->
+    <VEE_Plant_CyllenCluster.description>Eine dichte Ansammlung knolliger, fremdartiger Blätter, die in einem langsamen, herzschlagartigen Rhythmus pulsiert. Wer in ihrer Nähe steht, hat das unbehagliche, schleichende Gefühl, von tausend Augen beobachtet zu werden.</VEE_Plant_CyllenCluster.description>
+    <!-- EN: phorax tree -->
+    <VEE_Plant_PhoraxTree.label>Phoraxbaum</VEE_Plant_PhoraxTree.label>
+    <!-- EN: A towering, bizarre formation barely resembling a giant mushroom. Touching its trunk leaves a lingering, static-like tingling sensation in the mind. -->
+    <VEE_Plant_PhoraxTree.description>Ein hoch aufragendes, bizarres Gebilde, das entfernt an einen riesigen Pilz erinnert. Wer seinen Stamm berührt, spürt noch lange ein statisches Kribbeln im Kopf.</VEE_Plant_PhoraxTree.description>
+    <!-- EN: xyril tree -->
+    <VEE_Plant_XyrilTree.label>Xyrilbaum</VEE_Plant_XyrilTree.label>
+    <!-- EN: A hauntingly beautiful, tree-like structure that refracts light in impossible colors. It appears almost crystalline and fragile, despite piercing the earth to anchor itself. -->
+    <VEE_Plant_XyrilTree.description>Ein gespenstisch schönes, baumartiges Gebilde, das Licht in unmöglichen Farben bricht. Es wirkt fast kristallin und zerbrechlich, obwohl es sich tief in die Erde bohrt, um sich zu verankern.</VEE_Plant_XyrilTree.description>
+    <!-- EN: myrlox tree -->
+    <VEE_Plant_MyrloxTree.label>Myrloxbaum</VEE_Plant_MyrloxTree.label>
+    <!-- EN: A robust, twisted growth that resembles petrified muscle more than wood. It radiates a barely felt, unnatural warmth and smells sharply of ozone and burning copper. -->
+    <VEE_Plant_MyrloxTree.description>Ein robustes, verdrehtes Gewächs, das eher an versteinerte Muskeln als an Holz erinnert. Es strahlt eine kaum spürbare, unnatürliche Wärme aus und riecht stechend nach Ozon und verbranntem Kupfer.</VEE_Plant_MyrloxTree.description>
+</LanguageData>

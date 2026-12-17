@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: whiteout -->
+    <VEE_Whiteout.label>Whiteout</VEE_Whiteout.label>
+    <!-- EN: Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down. -->
+    <VEE_Whiteout.description>Starker, eisiger Schneefall, der die Genauigkeit von Fernkampfwaffen stark verringert, Feuer löscht und Leute verlangsamt.</VEE_Whiteout.description>
+    <!-- EN: swelter -->
+    <VEE_Swelter.label>Schwüle</VEE_Swelter.label>
+    <!-- EN: An unnatural, oppressive heat. -->
+    <VEE_Swelter.description>Eine unnatürliche, drückende Hitze.</VEE_Swelter.description>
+    <!-- EN: inferno -->
+    <VEE_Inferno.label>Inferno</VEE_Inferno.label>
+    <!-- EN: A catastrophic, unnatural, oppressive heat. -->
+    <VEE_Inferno.description>Eine katastrophale, unnatürliche, drückende Hitze.</VEE_Inferno.description>
+    <!-- EN: psychic rain -->
+    <VEE_PsychicRain.label>übersinnlicher Regen</VEE_PsychicRain.label>
+    <!-- EN: A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster. -->
+    <VEE_PsychicRain.description>Ein scheinbar übernatürlicher Regen, der die Beschaffenheit der Zeit selbst verändert. Alle Menschen und Tiere, die nicht unter einem Dach sind, altern deutlich schneller.</VEE_PsychicRain.description>
+    <!-- EN: long night -->
+    <VEE_LongNight.label>lange Nacht</VEE_LongNight.label>
+    <!-- EN: A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness. -->
+    <VEE_LongNight.description>Eine katastrophale Himmelsfinsternis hüllt die Welt in ein endloses, eisiges Zwielicht. Die Welt muss sich an künstliches Licht und eine erhöhte mentale Sensibilität gewöhnen, während in der Dunkelheit nächtliche Raubtiere und unterirdische Bedrohungen hervorkommen.</VEE_LongNight.description>
+</LanguageData>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: drought -->
+    <VEE_Drought.label>Dürre</VEE_Drought.label>
+    <!-- EN: Drought -->
+    <VEE_Drought.letterLabel>Dürre</VEE_Drought.letterLabel>
+    <!-- EN: An extreme drought has set over the area. Rain clouds have vanished, and the sun is baking the earth.\n\nOutdoor crops and wild plants will suffer heavily from the lack of moisture, almost halting their growth and eventually dying off. The fires will spread much quicker.\n\nPlants sown in hydroponics systems are not affected. -->
+    <VEE_Drought.letterText>Eine extreme Dürre hat die Gegend erfasst. Die Regenwolken sind verschwunden und die Sonne dörrt die Erde aus.\n\nFeldfrüchte und Wildpflanzen im Freien leiden stark unter der Trockenheit: Sie wachsen kaum noch und sterben schließlich ab. Feuer breiten sich viel schneller aus.\n\nPflanzen in Hydrokulturbecken sind nicht betroffen.</VEE_Drought.letterText>
+    <!-- EN: orbital ship crash -->
+    <VEE_SpaceBattle.label>Orbitalschiffabsturz</VEE_SpaceBattle.label>
+    <!-- EN: meteorite shower -->
+    <VEE_MeteoriteShower.label>Meteoritenschauer</VEE_MeteoriteShower.label>
+    <!-- EN: Meteorite Shower -->
+    <VEE_MeteoriteShower.letterLabel>Meteoritenschauer</VEE_MeteoriteShower.letterLabel>
+    <!-- EN: A cluster of meteorites has entered the atmosphere and is breaking apart directly over your area! \n\nSeveral rocks will strike the ground in a localized area over the next few hours. They will obliterate anything they hit.\n\nMeteorites like that are likely to leave behind some resources. -->
+    <VEE_MeteoriteShower.letterText>Eine Gruppe von Meteoriten ist in die Atmosphäre eingetreten und zerbricht direkt über deiner Gegend!\n\nIn den nächsten Stunden werden mehrere Gesteinsbrocken in einem begrenzten Bereich einschlagen. Sie vernichten alles, was sie treffen.\n\nSolche Meteoriten hinterlassen meist einige Ressourcen.</VEE_MeteoriteShower.letterText>
+    <!-- EN: crop sprout -->
+    <VEE_CropSprout.label>Wildwuchs</VEE_CropSprout.label>
+    <!-- EN: animal pod crash -->
+    <VEE_AnimalPodCrash.label>Tierkapsel abgestürzt</VEE_AnimalPodCrash.label>
+    <!-- EN: shuttle crash -->
+    <VEE_ShuttleCrash.label>Raumfähre abgestürzt</VEE_ShuttleCrash.label>
+    <!-- EN: earthquake -->
+    <VEE_Earthquake.label>Erdbeben</VEE_Earthquake.label>
+    <!-- EN: cargo pods (weapon) -->
+    <VEE_Cargopodsweapons.label>Vorratskapseln (Waffe)</VEE_Cargopodsweapons.label>
+    <!-- EN: cargo pods (apparel) -->
+    <VEE_Cargopodsapparel.label>Vorratskapseln (Kleidung)</VEE_Cargopodsapparel.label>
+    <!-- EN: caravan animals wander in -->
+    <VEE_CaravanAnimalsWanderIn.label>Karawanentiere wandern ein</VEE_CaravanAnimalsWanderIn.label>
+    <!-- EN: battle animals wander in -->
+    <VEE_BattleAnimalsWanderIn.label>Kampftiere wandern ein</VEE_BattleAnimalsWanderIn.label>
+    <!-- EN: wild men wander in -->
+    <VEE_WildMenWanderIn.label>wilde Menschen wandern ein</VEE_WildMenWanderIn.label>
+    <!-- EN: hunting party -->
+    <VEE_HuntingParty.label>Jagdgesellschaft</VEE_HuntingParty.label>
+    <!-- EN: wanderer join (traitor) -->
+    <VEE_WandererJoinsTraitor.label>Wanderer tritt bei (Verräter)</VEE_WandererJoinsTraitor.label>
+    <!-- EN: manhunter animal -->
+    <VEE_ManhunterSingleArrival.label>einzelner Menschenjäger</VEE_ManhunterSingleArrival.label>
+    <!-- EN: crashlanded survivors -->
+    <VEE_Crashlanded.label>bruchgelandete Überlebende</VEE_Crashlanded.label>
+    <!-- EN: psychic stimulation -->
+    <VEE_PsychicStimulation.label>übersinnliche Stimulation</VEE_PsychicStimulation.label>
+    <!-- EN: psychic overdrive -->
+    <VEE_PsychicOverdrive.label>übersinnliche Übersteuerung</VEE_PsychicOverdrive.label>
+    <!-- EN: psychic hum -->
+    <VEE_PsychicHum.label>übersinnliches Summen</VEE_PsychicHum.label>
+    <!-- EN: visitor group -->
+    <VEE_VisitorGroupRaid.label>Besuchergruppe</VEE_VisitorGroupRaid.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: psychic aurora -->
+    <VEE_Aurora.stages.0.label>übersinnliches Polarlicht</VEE_Aurora.stages.0.label>
+    <!-- EN: The view is amazing. -->
+    <VEE_Aurora.stages.0.description>Der Anblick ist atemberaubend.</VEE_Aurora.stages.0.description>
+    <!-- EN: superbloom psychic drone -->
+    <VEE_SuperbloomPsychicDrone.stages.0.label>übersinnliches Brummen der Superblüte</VEE_SuperbloomPsychicDrone.stages.0.label>
+    <!-- EN: My heart pounds and I'm sweating. All I can think of is hurting and suffering and all these enemies around me. They're my nightmare, my nightmare, my nightmare... -->
+    <VEE_SuperbloomPsychicDrone.stages.0.description>Mein Herz rast und ich schwitze. Ich kann nur noch an Schmerz und Leid denken und an all die Feinde um mich herum. Sie sind mein Albtraum, mein Albtraum, mein Albtraum ...</VEE_SuperbloomPsychicDrone.stages.0.description>
+</LanguageData>

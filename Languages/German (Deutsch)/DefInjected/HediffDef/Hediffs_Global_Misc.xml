@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Oh you dirty cheater, stop peeking behind the curtain! -->
+    <Traitor.description>Na, du alter Schummler, hör auf, hinter den Vorhang zu spähen!</Traitor.description>
+    <!-- EN: traitor -->
+    <Traitor.label>Verräter</Traitor.label>
+    <!-- EN: might join -->
+    <MightJoin.description>könnte beitreten</MightJoin.description>
+    <!-- EN: might join -->
+    <MightJoin.label>könnte beitreten</MightJoin.label>
+    <!-- EN: sun sickness -->
+    <VEE_SunSickness.label>Sonnenkrankheit</VEE_SunSickness.label>
+    <!-- EN: Severe cellular damage and blistering caused by unprotected exposure to solar radiation. Recovery is incredibly slow and leaves the skin highly sensitive for days. -->
+    <VEE_SunSickness.description>Schwere Zellschäden und Blasenbildung durch ungeschützte Sonnenstrahlung. Die Genesung verläuft äußerst langsam, und die Haut bleibt noch tagelang sehr empfindlich.</VEE_SunSickness.description>
+    <!-- EN: initial -->
+    <VEE_SunSickness.stages.0.label>beginnend</VEE_SunSickness.stages.0.label>
+    <!-- EN: minor -->
+    <VEE_SunSickness.stages.1.label>leicht</VEE_SunSickness.stages.1.label>
+    <!-- EN: moderate -->
+    <VEE_SunSickness.stages.2.label>mittel</VEE_SunSickness.stages.2.label>
+    <!-- EN: serious -->
+    <VEE_SunSickness.stages.3.label>schwer</VEE_SunSickness.stages.3.label>
+    <!-- EN: extreme -->
+    <VEE_SunSickness.stages.4.label>extrem</VEE_SunSickness.stages.4.label>
+    <!-- EN: long night -->
+    <VEE_LongNight.label>lange Nacht</VEE_LongNight.label>
+    <!-- EN: The celestial entity is emitting a heavy cosmic resonance. Organic beings will tire much faster than normal, and their psychic sensitivity will be dangerously amplified. -->
+    <VEE_LongNight.description>Die Himmelsentität sendet eine schwere kosmische Resonanz aus. Organische Wesen ermüden viel schneller als sonst, und ihre mentale Sensibilität ist gefährlich verstärkt.</VEE_LongNight.description>
+    <!-- EN: psychic bloom -->
+    <VEE_BloomPsychicSensitivity.label>übersinnliche Blüte</VEE_BloomPsychicSensitivity.label>
+    <!-- EN: The psychic lotuses are mutating nearby flora into vibrant, otherworldly variants, and the ambient psychic sensitivity of everyone in the region has doubled. -->
+    <VEE_BloomPsychicSensitivity.description>Die Psycho-Lotusse verwandeln die Pflanzen in ihrer Nähe in leuchtende, jenseitige Varianten, und die mentale Sensibilität aller in der Region hat sich verdoppelt.</VEE_BloomPsychicSensitivity.description>
+    <!-- EN: psychic relaxation -->
+    <VEE_PsychicRelaxationHediff.label>übersinnliche Entspannung</VEE_PsychicRelaxationHediff.label>
+    <!-- EN: Some distant engine of joy sent psychic vibrations that washed over the region, specifically resonating with the minds of a particular demographic. -->
+    <VEE_PsychicRelaxationHediff.description>Eine ferne Maschine der Freude hat übersinnliche Schwingungen ausgesandt, die über die Region hinweggefegt sind und gezielt mit den Köpfen einer bestimmten Bevölkerungsgruppe in Resonanz treten.</VEE_PsychicRelaxationHediff.description>
+    <!-- EN: psychic overdrive -->
+    <VEE_PsychicOverdriveHediff.label>übersinnliche Übersteuerung</VEE_PsychicOverdriveHediff.label>
+    <!-- EN: A wave of psychic energy has washed over the colony, resonating specifically with the minds of some of your colonists! -->
+    <VEE_PsychicOverdriveHediff.description>Eine Welle übersinnlicher Energie ist über die Kolonie hinweggefegt und tritt gezielt mit den Köpfen einiger deiner Kolonisten in Resonanz!</VEE_PsychicOverdriveHediff.description>
+    <!-- EN: psychic hum -->
+    <VEE_PsychicHumHediff.label>übersinnliches Summen</VEE_PsychicHumHediff.label>
+    <!-- EN: A weird, discordant psychic hum is vibrating through the minds of some people, seemingly chosen at random. -->
+    <VEE_PsychicHumHediff.description>Ein seltsames, misstönendes übersinnliches Summen vibriert durch die Köpfe einiger Leute, die scheinbar zufällig ausgewählt wurden.</VEE_PsychicHumHediff.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VEE_ResetSettings>Einstellungen zurücksetzen</VEE_ResetSettings>
+    <VEE_NeedToBeIngame>Du musst im Spiel sein, um Spielzustände zu beenden</VEE_NeedToBeIngame>
+    <VEE_StopWorldCondition>Weltzustand beenden ...</VEE_StopWorldCondition>
+    <VEE_StopMapCondition>Kartenzustand beenden ...</VEE_StopMapCondition>
+    <VEE_DaysBetweenPurpleEvents>Tage zwischen violetten Ereignissen:</VEE_DaysBetweenPurpleEvents>
+    <VEE_HideHazeVisualEffects>Dunstschleier ausblenden</VEE_HideHazeVisualEffects>
+    <VEE_HideHazeVisualEffectsDesc>Entfernt den Dunstschleier, der beim violetten Ereignis „Gluthitze“ erscheint. Betrifft nur den visuellen Effekt.</VEE_HideHazeVisualEffectsDesc>
+</LanguageData>

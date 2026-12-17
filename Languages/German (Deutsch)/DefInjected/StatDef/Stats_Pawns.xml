@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Sun sickness buildup multiplier -->
+    <VEF_SunSicknessBuildupMultiplier.label>Sonnenkrankheitsrate-Faktor</VEF_SunSicknessBuildupMultiplier.label>
+    <!-- EN: A factor on how fast sun sickness will be gained during a scorch incident. -->
+    <VEF_SunSicknessBuildupMultiplier.description>Ein Faktor dafür, wie schnell sich während einer Gluthitze Sonnenkrankheit aufbaut.</VEF_SunSicknessBuildupMultiplier.description>
+</LanguageData>

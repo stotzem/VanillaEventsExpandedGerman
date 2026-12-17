@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Animal transport pod crash -->
+    <VEE_AnimalPodCrashLabel>Tierkapsel abgestürzt</VEE_AnimalPodCrashLabel>
+    <VEE_AnimalPodCrashDesc>Eine Transportkapsel mit einem Tier ({PAWN_kind}) namens {PAWN_nameDef} stürzt in der Nähe ab. Falls es den Absturz überlebt, wird es schwer verletzt sein.\n\nWenn du seine Wunden behandelst, beschließt es vielleicht, zu bleiben.</VEE_AnimalPodCrashDesc>
+    <VEE_AnimalPodCrashLabel_AceptedJoining>Gerettetes Tier tritt bei</VEE_AnimalPodCrashLabel_AceptedJoining>
+    <VEE_AnimalPodCrashDesc_AceptedJoining>Das Tier, das du gerettet hast, tritt der Kolonie bei.</VEE_AnimalPodCrashDesc_AceptedJoining>
+    <VEE_AnimalPodCrashLabel_RefusedJoining>Gerettetes Tier tritt nicht bei</VEE_AnimalPodCrashLabel_RefusedJoining>
+    <VEE_AnimalPodCrashDesc_RefusedJoining>Das Tier, das du gerettet hast, tritt der Kolonie nicht bei.</VEE_AnimalPodCrashDesc_RefusedJoining>
+
+    <!-- Traitor -->
+    <VEE_TraitorLabel>Verräter: {PAWN_nameDef}</VEE_TraitorLabel>
+    <!-- {Hostile_FactionName} is not filled in by the mod (the original has the same token); kept so the key check stays clean -->
+    <VEE_TraitorDesc>{PAWN_nameDef} hat {PAWN_possessive} wahres Gesicht gezeigt!\n\n{PAWN_pronoun} war ein Agent der Fraktion {Hostile_FactionName} und wurde in deine Kolonie eingeschleust. Jetzt hat {PAWN_pronoun} sich gewaltsam gegen dich gewandt und greift deine Siedlung von innen an. Du kannst {PAWN_objective} überwältigen oder töten!</VEE_TraitorDesc>
+    <VEE_TraitorGroupLabel>Überfall (Besucher)</VEE_TraitorGroupLabel>
+    <!-- {0} is the faction name -->
+    <VEE_TraitorGroupDesc>Die Besucher entpuppen sich als getarnter Überfall der Fraktion {0}. Sie greifen sofort an.</VEE_TraitorGroupDesc>
+
+    <!-- Orbital ship crash -->
+    <VEE_OrbitalCrashLabel>Orbitalschiff abgestürzt</VEE_OrbitalCrashLabel>
+    <!-- {0} is the ship's name -->
+    <VEE_OrbitalCrashDesc>Ein riesiges Orbitalschiff ({0}) hat direkt über deiner Region einen katastrophalen Strukturschaden erlitten!\n\nIn den nächsten Stunden werden gewaltige Rumpfteile, instabile Triebwerkskomponenten, Frachträume und Rettungskapseln auf die Umgebung herabregnen.\n\nHalte deine Kolonisten unter Dächern oder weiche den herabstürzenden Trümmern vorsichtig aus. Sobald der Trümmerregen vorbei ist, gibt es jede Menge Ressourcen zu bergen und wahrscheinlich Überlebende aus den Wrackteilen zu retten.</VEE_OrbitalCrashDesc>
+
+    <!-- Shuttle Crash -->
+    <VEE_ShuttleCrashLabel>Raumfähre abgestürzt</VEE_ShuttleCrashLabel>
+    <VEE_ShuttleCrashDesc>Eine schwer beschädigte Raumfähre stürzt vom Himmel und wird in der Nähe hart aufschlagen.\n\nBeim Aufprall wird Sprit verspritzt und ein gefährliches Feuer entfacht.\n\nIm Wrack finden sich Fracht und Passagiere.\n\nDu musst schnell handeln, wenn du die Überlebenden retten, die Fracht bergen und verhindern willst, dass sich das Feuer unkontrolliert ausbreitet.</VEE_ShuttleCrashDesc>
+
+    <!-- Earthquake -->
+    <!-- {0} is the magnitude, a number -->
+    <VEE_EarthquakeLabel>Erdbeben (Stärke {0})</VEE_EarthquakeLabel>
+    <VEE_EarthquakeDesc>Ein Erdbeben der Stärke {0} hat die Region erschüttert!\n\nDie heftigen Erschütterungen haben den Boden aufgerissen und in der Nähe des Epizentrums schwere Schäden an Bauwerken verursacht. Möglicherweise sind Reparaturen nötig.</VEE_EarthquakeDesc>
+
+    <!-- Cargo pods (weapons) -->
+    <VEE_WeaponCargoPodLabel>Vorratskapseln (Waffe)</VEE_WeaponCargoPodLabel>
+    <VEE_WeaponCargoPodDesc>Du hast eine Vorratskapsel entdeckt, die in der Nähe landet!\n\nSie scheint eine Waffe zu transportieren, die du aus dem Wrack bergen kannst.</VEE_WeaponCargoPodDesc>
+
+    <!-- Cargo pods (apparel) -->
+    <VEE_ApparelCargoPodLabel>Vorratskapseln (Kleidung)</VEE_ApparelCargoPodLabel>
+    <VEE_ApparelCargoPodDesc>Du hast mehrere Vorratskapseln entdeckt, die in der Nähe landen!\n\nSie scheinen zufällige Kleidung zu enthalten, die du aus den Wracks bergen kannst.</VEE_ApparelCargoPodDesc>
+
+    <!-- Caravan animals wander in -->
+    <VEE_CaravanAnimalsWanderLabel>Karawanentiere wandern ein</VEE_CaravanAnimalsWanderLabel>
+    <!-- {0} is the plural animal label (no grammar) -->
+    <VEE_CaravanAnimalsWanderDesc>Eine kleine Gruppe Tiere ist aus der Wildnis in die Gegend gewandert: {0}.\n\nSie scheinen die Überreste einer verirrten oder zerstörten Händlerkarawane zu sein, denn sie schleppen Packtaschen voller Handelswaren.\n\nDu kannst versuchen, die Tiere zu zähmen, um sie samt Ladung gefahrlos zu übernehmen, oder du jagst sie, um dir die Vorräte mit Gewalt zu holen.</VEE_CaravanAnimalsWanderDesc>
+
+    <!-- Crop sprout -->
+    <!-- {0} is the plant label (no grammar) -->
+    <VEE_CropSproutLabel>Wildwuchs: {0}</VEE_CropSproutLabel>
+    <VEE_CropSproutDesc>In der Nähe ist ein Hain wild wachsender Pflanzen gesprossen: {0}!\n\nWenn du wartest, bis die Pflanzen ausgewachsen sind, kannst du sie ernten.</VEE_CropSproutDesc>
+
+    <!-- Battle animals wander in -->
+    <VEE_BattleAnimalsWanderLabel>Kampftiere wandern ein</VEE_BattleAnimalsWanderLabel>
+    <!-- {0} is the plural animal label (no grammar) -->
+    <VEE_BattleAnimalsWanderDesc>Ein kleines Rudel Tiere ist aus der Wildnis in die Gegend gewandert: {0}.\n\nSie scheinen an Menschen gewöhnt zu sein und haben sich sofort der Kolonie angeschlossen.\n\nDank ihrer natürlichen Kampffähigkeiten geben sie hervorragende Wachtiere ab, wenn du jemanden für ihre Ausbildung einteilst. Kannst du sie nicht ernähren, kannst du sie stattdessen schlachten.</VEE_BattleAnimalsWanderDesc>
+
+    <!-- wild men wander in -->
+    <VEE_WildMenWanderLabel>Wilde Menschen wandern ein</VEE_WildMenWanderLabel>
+    <VEE_WildMenWanderDesc>Ein kleiner Stamm von Menschen, die unter wilden Tieren leben, ist in die Gegend gewandert.\n\nSie sind primitiv und hungrig und werden aktiv nach Nahrung suchen – auch auf deinen Feldern und in ungesicherten Nahrungslagern.\n\nDu kannst versuchen, sie einzeln zu zähmen und in deine Kolonie aufzunehmen, sie festzunehmen oder sie mit Gewalt zu vertreiben, falls sie zu lästig werden.</VEE_WildMenWanderDesc>
+
+    <!-- Hunting party -->
+    <VEE_HuntingPartyLabel>Jagdgesellschaft</VEE_HuntingPartyLabel>
+    <!-- {0} is the faction -->
+    <VEE_HuntingPartyDesc>Eine kleine Jagdgesellschaft der Fraktion {0} hat die Gegend betreten.\n\nSie sind gekommen, um die örtlichen Wildtiere wegen Fleisch und Leder zu jagen. Sie sind friedlich und greifen deine Kolonisten nicht an, könnten aber das Wild in der Gegend dezimieren. Sobald jeder Jäger ein Tier erlegt hat, packen sie ihre Beute ein und ziehen ab.</VEE_HuntingPartyDesc>
+
+    <VEE_Decay>Verdorrt wegen Dürre.</VEE_Decay>
+    <VEE_DroughtGui>Fruchtbarkeit wegen Dürre angepasst: {0}</VEE_DroughtGui>
+
+    <!--Single manhunter-->
+    <!-- {0} is the animal label (no grammar) -->
+    <VEE_ManhunterSingleArrivalLabel>Menschenjäger: {0}</VEE_ManhunterSingleArrivalLabel>
+    <VEE_ManhunterSingleArrivalDesc>Ein einzelnes Tier mit Skaria ist aus der Wildnis in die Gegend gekommen: {0}.\n\nEs ist völlig tollwütig und greift jeden Menschen an, den es sieht. Halte deine Kolonisten drinnen oder ziehe sie ein, um die Bedrohung zu beseitigen.\n\nWegen der Krankheit wird es vermutlich in ein paar Tagen von selbst sterben.</VEE_ManhunterSingleArrivalDesc>
+
+    <!--Crashlanded-->
+    <VEE_CrashlandedLabel>Bruchlandung</VEE_CrashlandedLabel>
+    <VEE_CrashlandedDesc>Drei Rettungskapseln sind in der Nähe eingeschlagen.\n\nDrei Überlebende sind benommen und orientierungslos aus den Wracks gestiegen. Sie scheinen nur knapp einem Schiff entkommen zu sein, das im Orbit auseinandergerissen wurde. Vermutlich werden sie hier rasten, um sich von der Kryptoschlafkrankheit zu erholen, bevor sie weiterziehen.</VEE_CrashlandedDesc>
+    <VEE_CrashlandedChoiceLabel>Überlebende bieten Beitritt an</VEE_CrashlandedChoiceLabel>
+    <VEE_CrashlandedChoiceText>Den bruchgelandeten Überlebenden ist aufgefallen, wie klein deine Kolonie ist. Weil sie wissen, dass man auf dem Rand allein kaum überleben kann, bieten sie an, sich deiner Siedlung anzuschließen – samt ihrem Haustier und ihren Vorräten.\n\nNimmst du ihr Angebot an?</VEE_CrashlandedChoiceText>
+    <VEE_CrashlandedLeaving>Die bruchgelandeten Überlebenden packen ihre Sachen und ziehen weiter.</VEE_CrashlandedLeaving>
+
+    <!-- Whiteout Refugees -->
+    <VEE_WhiteoutRefugees>Verzweifelte Flüchtlinge</VEE_WhiteoutRefugees>
+    <!-- {0} is the number of refugees -->
+    <VEE_WhiteoutRefugeesText>Eine kleine Gruppe von {0} frierenden Überlebenden ist am Rand deiner Siedlung aufgetaucht.\n\nWegen des anhaltenden Whiteouts sind sie stark unterkühlt und am Verhungern. Sie flehen dich an, deine Türen zu öffnen und Wärme und Essen mit ihnen zu teilen.\n\nSei gewarnt: Sie haben den wilden Blick verzweifelter Menschen. Wenn du sie abweist und im Schnee erfrieren lässt, werden sie wahrscheinlich versuchen, sich deine Unterkunft mit Gewalt zu nehmen.\n\nNimmst du sie auf?</VEE_WhiteoutRefugeesText>
+    <VEE_WhiteoutRefugees_Accepted>Die Flüchtlinge sind dankbar für deine Gnade und haben sich der Kolonie angeschlossen, um sich von ihren Strapazen zu erholen.</VEE_WhiteoutRefugees_Accepted>
+    <VEE_WhiteoutRefugees_Rejected>Die Flüchtlinge wenden sich gegen dich! Verraten und verzweifelt haben sie geschworen, sich deine Unterkunft mit Gewalt zu nehmen.\n\nSie greifen sofort an.</VEE_WhiteoutRefugees_Rejected>
+
+    <!-- Psychic stimulation -->
+    <!-- Shown as "<condition label>: Jung" and, lowercased, in the condition's letterText ("die jung sind") -->
+    <VEE_Young>Jung</VEE_Young>
+    <VEE_Elder>Alt</VEE_Elder>
+
+    <!-- Psychic overdrive -->
+    <!-- Shown as "<condition label>: Männlich" and, lowercased, in the condition's letterText ("die männlich sind") -->
+    <VEE_Male>Männlich</VEE_Male>
+    <VEE_Female>Weiblich</VEE_Female>
+
+    <!-- All stage incidents -->
+    <!-- {0} is the stage name, {1} a duration ("3 Tage") -->
+    <VEE_CurrentStage>Aktuelle Phase: {0}. Bisherige Dauer: {1}</VEE_CurrentStage>
+</LanguageData>

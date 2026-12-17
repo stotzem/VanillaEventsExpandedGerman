@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: deep snow -->
+    <VEE_DeepSnow.label>Tiefschnee</VEE_DeepSnow.label>
+    <!-- EN: A heavy, compacted layer of snow that resists movement and muffles sound. Can be mined to remove it. -->
+    <VEE_DeepSnow.description>Eine schwere, verdichtete Schneeschicht, die Bewegungen behindert und Geräusche dämpft. Kann abgebaut werden, um sie zu entfernen.</VEE_DeepSnow.description>
+</LanguageData>

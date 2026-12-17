@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: enemy raid whiteout -->
+    <RaidEnemyPurple.label>feindlicher Überfall (Whiteout)</RaidEnemyPurple.label>
+    <!-- EN: manhunter pack -->
+    <ManhunterPackPurple.label>menschenjagendes Rudel</ManhunterPackPurple.label>
+    <!-- EN: infestation -->
+    <InfestationPurple.label>Insektenplage</InfestationPurple.label>
+    <!-- EN: Infestation -->
+    <InfestationPurple.letterLabel>Insektenplage</InfestationPurple.letterLabel>
+    <!-- EN: Giant insects are tunneling towards you! They will break through in a few seconds and plant hives.\n\nThe hives will spawn more insects and more hives.\n\nIf you don't want the insects to infest the whole area, destroy the hives. But beware - the bugs will defend their home. -->
+    <InfestationPurple.letterText>Riesige Insekten graben sich zu dir durch! In wenigen Sekunden brechen sie durch und legen Insektenstöcke an.\n\nDie Insektenstöcke bringen weitere Insekten und weitere Insektenstöcke hervor.\n\nWenn du nicht willst, dass die Insekten die ganze Gegend befallen, zerstöre die Insektenstöcke. Aber Vorsicht – die Insekten verteidigen ihr Zuhause.</InfestationPurple.letterText>
+    <!-- EN: mass animal insanity -->
+    <AnimalInsanityMassPurple.label>verrückte Tiere</AnimalInsanityMassPurple.label>
+    <!-- EN: desperate refugees -->
+    <VEE_WhiteoutRefugees.label>verzweifelte Flüchtlinge</VEE_WhiteoutRefugees.label>
+</LanguageData>

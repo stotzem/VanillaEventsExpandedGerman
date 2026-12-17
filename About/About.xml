@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.VanillaEventsExpanded.german</packageId>
+    <name>Vanilla Events Expanded German / Deutsch (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>1.7.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>VanillaExpanded.VEE</packageId>
+            <displayName>Vanilla Events Expanded</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VEE</li>
+    </loadAfter>
+    <description>German translation for Vanilla Events Expanded by Oskar Potocki.
+
+Deutsche Übersetzung für Vanilla Events Expanded von Oskar Potocki.</description>
+</ModMetaData>

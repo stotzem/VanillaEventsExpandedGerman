@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: wilted psychic lotus -->
+    <VEE_Plant_PsychicLotus_Wilted.label>verwelkter Psycho-Lotus</VEE_Plant_PsychicLotus_Wilted.label>
+    <!-- EN: A wilted, ethereal bloom that acted as a dimensional anchor. Now dead and withering. -->
+    <VEE_Plant_PsychicLotus_Wilted.description>Eine verwelkte, ätherische Blüte, die als dimensionaler Anker diente. Jetzt abgestorben und verwelkend.</VEE_Plant_PsychicLotus_Wilted.description>
+    <!-- EN: wilted vysp strands -->
+    <VEE_Plant_VyspStrands_Wilted.label>verwelkte Vysp-Fäden</VEE_Plant_VyspStrands_Wilted.label>
+    <!-- EN: Bizarre, thread-like growths that hummed faintly when approached. Now dead and withering. -->
+    <VEE_Plant_VyspStrands_Wilted.description>Bizarre, fadenartige Gewächse, die leise summten, wenn man sich ihnen näherte. Jetzt abgestorben und verwelkend.</VEE_Plant_VyspStrands_Wilted.description>
+    <!-- EN: wilted cyllen cluster -->
+    <VEE_Plant_CyllenCluster_Wilted.label>verwelktes Cyllen-Büschel</VEE_Plant_CyllenCluster_Wilted.label>
+    <!-- EN: A dense grouping of bulbous alien foliage that pulsed with a slow, heartbeat-like rhythm. Now dead and withering. -->
+    <VEE_Plant_CyllenCluster_Wilted.description>Eine dichte Ansammlung knolliger, fremdartiger Blätter, die in einem langsamen, herzschlagartigen Rhythmus pulsierte. Jetzt abgestorben und verwelkend.</VEE_Plant_CyllenCluster_Wilted.description>
+    <!-- EN: wilted phorax tree -->
+    <VEE_Plant_PhoraxTree_Wilted.label>verwelkter Phoraxbaum</VEE_Plant_PhoraxTree_Wilted.label>
+    <!-- EN: A towering, bizarre formation barely resembling a giant mushroom. Now dead and withering. -->
+    <VEE_Plant_PhoraxTree_Wilted.description>Ein hoch aufragendes, bizarres Gebilde, das entfernt an einen riesigen Pilz erinnert. Jetzt abgestorben und verwelkend.</VEE_Plant_PhoraxTree_Wilted.description>
+    <!-- EN: wilted xyril tree -->
+    <VEE_Plant_XyrilTree_Wilted.label>verwelkter Xyrilbaum</VEE_Plant_XyrilTree_Wilted.label>
+    <!-- EN: A wilted, tree-like structure that refracted light in impossible colors. Now dead and withering. -->
+    <VEE_Plant_XyrilTree_Wilted.description>Ein verwelktes, baumartiges Gebilde, das Licht in unmöglichen Farben brach. Jetzt abgestorben und verwelkend.</VEE_Plant_XyrilTree_Wilted.description>
+    <!-- EN: wilted myrlox tree -->
+    <VEE_Plant_MyrloxTree_Wilted.label>verwelkter Myrloxbaum</VEE_Plant_MyrloxTree_Wilted.label>
+    <!-- EN: A robust, twisted growth that resembles petrified muscle more than wood. Now dead and withering. -->
+    <VEE_Plant_MyrloxTree_Wilted.description>Ein robustes, verdrehtes Gewächs, das eher an versteinerte Muskeln als an Holz erinnert. Jetzt abgestorben und verwelkend.</VEE_Plant_MyrloxTree_Wilted.description>
+</LanguageData>

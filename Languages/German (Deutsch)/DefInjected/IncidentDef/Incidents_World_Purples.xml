@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: whiteout -->
+    <VEE_Whiteout.label>Whiteout</VEE_Whiteout.label>
+    <!-- EN: scorch -->
+    <VEE_Scorch.label>Gluthitze</VEE_Scorch.label>
+    <!-- EN: long night -->
+    <VEE_LongNight.label>lange Nacht</VEE_LongNight.label>
+    <!-- EN: psychic bloom -->
+    <VEE_PsychicBloom.label>übersinnliche Blüte</VEE_PsychicBloom.label>
+    <!-- EN: psychic rain -->
+    <VEE_PsychicRain.label>übersinnlicher Regen</VEE_PsychicRain.label>
+    <!-- EN: Psychic Rain -->
+    <VEE_PsychicRain.letterLabel>Übersinnlicher Regen</VEE_PsychicRain.letterLabel>
+    <!-- EN: A dangerous psychic entity caused disturbance on subatomic levels, resonating across all particles of the atmosphere. -->
+    <VEE_PsychicRain.letterText>Eine gefährliche übersinnliche Entität hat eine Störung auf subatomarer Ebene ausgelöst, die durch sämtliche Teilchen der Atmosphäre schwingt.</VEE_PsychicRain.letterText>
+</LanguageData>
